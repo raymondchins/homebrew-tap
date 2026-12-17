@@ -1,6 +1,6 @@
 cask "speakey" do
-  version "1.3.11"
-  sha256 "5ff21e2c4bfd45e051a532cd1ac9787e799f7e0f22395854205b3810ede21d71"
+  version "1.3.12"
+  sha256 "e49c2fe202cfd70787a846ff8675fce11e9ac78ff685aca6cf5d91174dfa91b0"
 
   url "https://github.com/raymondchins/speakey-releases/releases/download/v#{version}/Speakey.dmg"
   name "Speakey"
